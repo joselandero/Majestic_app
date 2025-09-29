@@ -1,0 +1,1621 @@
+/*fuentes*/
+
+@font-face {
+    font-family: 'Foco';
+    src: url('../fonts/Foco.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+@font-face {
+    font-family: 'FocoBlack';
+    src: url('../fonts/FocoBlack.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'FocoBold';
+    src: url('../fonts/FocoBold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'RobotoRegular';
+    src: url('https://live.feeltourist.com/majestic/totem/css/fonts/Roboto-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+@font-face {
+    font-family: 'nobel';
+    src: url('../fonts/nobel.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+
+/*************css*****************/
+
+
+/* *{
+    font-family: 'nobel';
+} */
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+.header{
+    background: #B59461;
+    border-bottom: 2px solid white;
+}
+
+.header-light em{
+    background: white;
+}
+
+.sidebar-header-image .sidebar-logo {
+    background-size: 50%;
+    background-position: center;
+    width: 95%;
+    margin-left: 2%;
+}
+
+
+.header-logo {
+    background-size: auto 53px;
+}
+
+.sidebars-light .sidebar{
+    background-color: white;
+}
+
+.sidebars-light span, .menu-light span{
+    color: black;
+}
+
+.sidebars-light .active-item span {
+    color: black !important;
+}
+
+.sidebars-light .submenu span, .menu-light .submenu span {
+    color: #363636;
+}
+
+.sidebars-light .submenu i:first-child {
+    color: #363636;
+}
+
+#page-content{
+    /*background: url('../images/fondo.jpg');*/
+    /*background: url('https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/fondo.jpg');*/
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.bg-2{
+    background: url('https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/fondo2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Inicio Restaurantes */
+
+.restaurante_ficha_imagen{
+    width: 90%;
+    margin-left: 5%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    height: 230px;
+}
+
+.restaurante_ficha_imagen > img{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.restaurante_ficha_texto{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.restaurante_ficha_texto_titulo{
+    text-align: center;
+    background: #e4002b !important;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    /*font-family: 'FocoBold';*/
+}
+
+.restaurante_ficha_tarjeta{
+    position: relative;
+    margin-top: 15px;
+    background: #ededed !important;
+    color: black;
+}
+
+/* .restaurante_ficha_tarjeta > div{
+    display: inline;
+} */
+
+.restaurante_ficha_tarjeta_titulo{
+    color: #e4002b;
+    /*font-family: 'FocoBold';*/
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.restaurante_ficha_tarjeta_img{
+    display: none;
+}
+
+.restaurante_ficha_texto_detalles{
+    padding-left: 10px;
+    padding-right: 10px;
+    color: black;
+    margin: 5px;
+}
+
+.recepcion_servicios_icono_texto, .texto_corporativo_hd, .tarjeta_contenido_bungalow, .imagen_texto_spa_riu {
+    width: 90%;
+    margin-left: 5%;
+    background-color: #ededed !important;
+    /*color: #e4002b;*/
+    padding: 5px;
+    min-height: 38px;
+}
+
+.imagen_texto_spa_riu, .recepcion_servicios_icono_texto{
+    color: #e4002b;
+}
+
+
+.recepcion_servicios_icono > img, .recepcion_servicios_icono_2 > img{
+    position: absolute;
+    z-index: 1;
+    height: 34px;
+    left: 6%;
+    top: 2px;
+    padding: 2px;
+}
+
+.recepcion_servicios_texto, .recepcion_servicios_texto_2, .tarjeta_contenido_bungalow {
+    margin-top: 10px;
+    width: 75%;
+    float: left;
+    background-color: #cdcdcd;
+    height: 87px;
+}
+
+.recepcion_servicios_icono_texto, recepcion_servicios_icono_texto_2 {
+    color: black;
+    padding-left: 0px !important;
+    text-align: center;
+    background: transparent !important;
+    font-size: 16px;
+}
+
+.texto_corporativo_hd{
+    margin-bottom: 20px;
+    line-height: 23px;
+}
+
+.texto_corporativo_hd > br{
+    display: block;
+}
+
+.subTitle{
+    width: 90%;
+    margin-left: 5%;
+    padding: 5px;
+    text-align: center;
+    background: #ededed !important;
+    color: #e4002b;
+    text-transform: uppercase;
+}
+
+
+/* Salud y belleza */
+
+.imagen_spa_riu, .foto_riu_piscina, .imagen_habitaciones_hd{
+    height: 200px !important;
+    width: 90%;
+    margin-left: 5%;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contentImgWrapper.tipo1{
+    width: 90%;
+    margin-left: 5%;
+}
+
+.contentImgWrapper.tipo1 > img{
+    width: 100%;
+}
+
+.texto_generico_gym{
+    width: 90%;
+    margin-left: 5%;
+    background: #244159 !important;
+    color: white;
+    margin-top: -10px;
+    text-align: center;
+    font-size: 16px;
+    padding: 5px 10px 5px 10px;
+    text-transform: uppercase;
+}
+
+.recepcion_servicios_icono_2 > img{
+    display: none;
+}
+
+.texto_cabeza_tipo_tabla_spa{
+    background: #e4002b;
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+
+.tabla_spa > tbody > tr > td{
+    width: 50%;
+    padding: 5px;
+    background-color: #ededed ;
+    color: black;
+}
+
+.texto_titulo_tabla_spa{
+    background-color: rgba(255,255,255,1) !important;
+}
+
+/* Recepción */
+
+.tarjeta_contenido_bungalow_titulo{
+    width: calc(100% - 50px);
+    height: 40px;
+    text-align: center;
+    float: right;
+    text-align: left;
+}
+
+.tarjeta_contenido_bungalow_img{
+    width: 50px;
+    height: 40px;
+    text-align: center;
+    float: right;
+}
+
+.tarjeta_contenido_bungalow_img > img{
+    height: 40px;
+}
+
+.menu-item{
+    background-color: white;
+    color: #B59461;
+    text-shadow: none !important;
+    /*font-family: 'Foco';*/
+}
+
+
+
+.lines {
+    background: #B59461;
+}
+
+
+.css_imagen_menu_hexagono {
+    width: 51%;
+    height: auto;
+    margin-left: 26%;
+    margin-top: 10%;
+}
+
+.css_titulo_menu_hexagono {
+    background-color: transparent;
+    font-size: 11px;
+    margin-top: -33px;
+    font-weight: 400;
+}
+
+
+.menu-item:hover{
+    background-color: white;
+    color: #B59461;
+}
+
+
+strong {
+    font-weight: bolder;
+    color: #244159;
+}
+
+.nombre-centro-hotel{
+    background: #B59461;
+}
+
+
+/*********** Titulo secciones *************/
+.titulo-secciones {
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 9;
+    font-size: 24px;
+    /*font-family: FocoBold;*/
+}
+
+
+.page-blog-title {
+    background-color: #B59461 !important;
+    color: white;
+    font-weight: bold;
+}
+
+.taken-day i {
+    color: #B59461;
+}
+
+
+.img_icono_estancia > img {
+    width: 44%;
+    margin-left: 23%;
+}
+
+.width_24_estancia > .tarjeta_contenido_bungalow_titulo {
+    width: 100%;
+    height: auto;
+    text-align: center !important;
+    float: right;
+    line-height: 16px;
+    margin-bottom: 0px;
+    color: white;
+}
+
+
+.width_24_estancia {
+    margin-top: 10px;
+    width: 42.5%;
+    margin-left: 5% !important;
+    position: relative;
+    float: left;
+    max-height: 175px;
+    background-color: #244159 !important;
+    height: 104px !important;
+}
+
+
+.titulos_seccion_mejora_estancia {
+    text-align: center;
+    background-color: #ededed;
+    margin-left: 5%;
+    width: 90%;
+    color: #e4002b !important;
+}
+
+
+/* .menu-options span {
+    font-family: 'foco', sans-serif;
+} */
+
+.restaurante_ficha_carta_botton {
+    /*display: none;*/
+    position: absolute;
+    bottom: 90px;
+    right: 0;
+    color: #ffffff;
+    padding: 2px 10px 2px 10px;
+}
+
+
+.restaurante_ficha_carta_botton.js_contenidos_masinfo_idioma, .restaurante_ficha_carta_botton.js_contenidos_masinfo_jpg_idiomas {
+    border: 3px solid #6d6058;
+    /* box-shadow: 2px 3px 10px 0px; */
+    font-weight: bold;
+    background: #B59461 !important;
+    background-position-x: 0%;
+    background-position-y: 0%;
+    background-repeat: repeat;
+    background-image: none;
+    background-size: auto;
+    color: #ffffff !important;
+    background-position: left 10px center !important;
+    background-repeat: no-repeat !important;
+    background-size: 25px !important;
+    padding-left: 40px !important;
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/carta_r2.svg") !important;
+    padding: 5px 10px 5px 38px !important;
+    font-size: 12px;
+}
+
+.restaurante_ficha_carta_botton.js_contenidos_masinfo_idioma_v2 {
+    border: 0px;
+    font-weight: bold;
+    background: #B59461 !important;
+    background-image: none;
+    color: #ffffff !important;
+    background-image: none !important;
+    padding: 5px !important;
+    font-size: 12px;
+}
+
+
+/* .restaurante_ficha_carta_botton_principal.js_contenidos_masinfo_idioma, .restaurante_ficha_carta_botton_principal.js_contenidos_masinfo_jpg_idiomas {
+    border: 0px !important;
+    position: relative !important;
+    bottom: 0 !important;
+    box-shadow: 2px 3px 10px 0px;
+    font-weight: bold;
+    background: #B59461 !important;
+    background-position-x: 0%;
+    background-position-y: 0%;
+    background-repeat: repeat;
+    background-image: none;
+    background-size: auto;
+    color: #ffffff !important;
+    background-position: left 10px center !important;
+    background-repeat: no-repeat !important;
+    background-size: 20px !important;
+    padding-left: 40px !important;
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/carta_r2.svg") !important;
+    padding: 8px 10px 8px 38px !important;
+    font-size: 12px;
+    width: 130px;
+} */
+
+.restaurante_ficha_carta_botton_franjas {
+    border: 0px !important;
+    position: absolute !important;
+    bottom: -15px !important;
+    right: 0 !important;
+    width: 112px !important;
+}
+
+.boton-alta{
+    width: 210px;
+    background: #ca5c5c;
+    font-size: 20px;
+    padding: 10px 10px 5px 10px;
+    text-align: center;
+    color: white;
+    margin-left: calc(50% - 105px);
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.calendar-days i {
+    margin-top: 1px;
+}
+
+.width_1, .width_1:hover {
+    width: 10%;
+    font-size: 15px;
+    background-color: #244159;
+    color: white;
+    clear: both;
+    display: block;
+    height: 30px;
+    float: left;
+    /* vertical-align: middle; */
+    padding-top: 5px;
+}
+
+
+.width_20 {
+    width: 90%;
+    font-size: 14px;
+    background-color: white;
+    color: black;
+    display: block;
+    float: left;
+    height: 30px;
+    padding-top: 7px;
+}
+
+
+.calendar-hour h4 {
+    line-height: 18px;
+}
+
+/*.heading-strip {
+    border-bottom: 2px solid #c4a778;
+}*/
+
+.content-fondo-nombre-destino {
+    color: #e4002b;
+    text-shadow: 1px 1px 5px rgba(255,255,255,0.95);
+    line-height: 21px;
+}
+
+.content-destinos {
+    height: 22%;
+    width: 49%;
+    float: left;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    margin-right: 1%;
+    margin-top: 1%;
+}
+
+.content-absolute {
+    width: 90%;
+    margin-left: 5%;
+}
+
+.icono_linea > img {
+    width: auto;
+    height: 60px;
+    margin-left: 42%;
+}
+
+/********CSS ICONOS LATERAL********************/
+
+
+.icon-all_inclusive {
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/all.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-programa_navidad{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/navidad.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-guest-assist {
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/logoguest.png") no-repeat scroll center center / 80% auto;
+}
+
+.icon-mapahotel{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/mapa.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-cuestionarioDeCalidad{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/reglas.svg") no-repeat scroll center center / 80% auto;
+}
+
+
+.icon-zapateria{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/club.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-telefonoEmergencia {
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/telefono.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-compras{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/promo.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-servicios{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/hotelr.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-boutique{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/soste_webapp.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-copas{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/bares.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-entretenimiento{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/calendar.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-precheckin{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/precheckin.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-certificado {
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/certificado_dorado.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-mascara{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/covid.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-hotel{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/info.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-welcome{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/welcome.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-rose{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/rose.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-optica{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/entrete.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-star{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/all.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-res{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/res.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-cocktail2{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/bares.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-joyeria{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/diamante.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-gym{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/gym.svg") no-repeat scroll center center / 80% auto;
+}
+
+
+.icon-habitacionSup{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/bed.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-tratamientos{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/icon_tratamientos_45.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-golf{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/golf.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-hotel45{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/icon_hotel_45.svg") no-repeat scroll center center / 80% auto;
+}
+
+
+.icon-restaurantes{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/res.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-destinos{
+    background: url("../images/iconos/destinosr.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-piscina{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/res.svg") no-repeat scroll center center / 80% auto;
+}
+
+.icon-buttler-service{
+    background: url("https://live.feeltourist.com/majestic/contenido/centro_3801/feelapp/iconos/buttler-service.svg") no-repeat center center / auto 80%;
+}
+
+.boton-alta{
+    text-transform: uppercase;
+}
+
+/* Idiomas */
+.content-idiomas{
+    background: #B59461;
+}
+
+.active_idioma {
+    color: white !important;
+}
+
+
+/* Nuevo */
+
+.seccion_habitaciones_hd {
+    width: 100% !important;
+    height: auto;
+    margin-top: 20px;
+}
+
+.titulo_pinero, .css_titulo_karisma {
+    background: #B59461;
+    color: white;
+    padding-left: 0px;
+    text-align: center;
+    font-size: 18px !important;
+}
+
+.imagen_habitaciones_pinero, .imagen_restaurante_pinero{
+    min-height: 175px !important;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.texto_corporativo_pinero, .texto_corporativo_restaurante_pinero, .texto_corporativo_restaurante_pinero2{
+    background: #c6c6c6;
+}
+
+.texto_corporativo_pinero{
+    height: auto !important;
+}
+
+.texto_corporativo_restaurante_pinero{
+   height: auto !important;
+}
+
+.texto_corporativo_restaurante_pinero2{
+    /*min-height: 75px !important;*/
+    height: auto !important;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.css_texto_restaurante {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    line-height: 21px;
+}
+
+/* .texto_corporativo_restaurante_pinero2{
+    margin-top: -30px;
+} */
+
+.css_tira_cabecera_mapa{
+    width: 100%;
+}
+
+
+.light-overlay {
+    /* background-color: rgba(1,1,1,0.75); */
+    /* background-color: rgba(192, 190, 190, 0.8); */
+    background-color: #F3FBFD;
+}
+
+.li_icono_restaurante {
+    color: #244159;
+    padding-top: 7px;
+}
+
+.css_letra_titulos_tipo_karisma {
+    display: block;
+    float: left;
+    padding-right: 5px;
+    padding-left: 5px;
+}
+
+.letra_gris_pinero {
+    padding: 5px;
+    text-align: justify;
+}
+
+.icon-svg.tamano_icono.icon-cama, .icon-svg.tamano_icono.icon-ocupacion {
+    display: none;
+}
+
+.li_icono {
+    line-height: 21px;
+    padding: 5px;
+    text-align: justify;
+}
+
+ul {
+    margin-bottom: 0px;
+}
+
+.letra_gris_pinero > .margen_li_restaurante{
+
+list-style: none;
+display: block;
+width: 100%;
+float: left;
+height: 24px;
+
+}
+
+.displayNone,.displayNone {
+    display: none !important;
+}
+
+/******** Prueba *********/
+.texto_corporativo_restaurante_pinero2{
+    height: auto !important;
+    position: relative;
+}
+
+.letra_gris_pinero {
+    position: relative;
+    /*display: inline-block;*/
+    background-color: white;
+    padding: 5%;
+}
+
+.titulo_hotel {
+    font-size: 26px;
+    padding-left: 5px;
+    padding-top: 6px;
+}
+
+.descripcion_hotel {
+    font-size: 20px;
+    padding-left: 5px;
+}
+
+.css_subtitulo_dorado{
+    color: #9c8765;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+#datos-hotel {
+    width: 80%;
+    margin-left: 10%;
+    color: white;
+    text-shadow: none;
+    margin-top: 22px;
+    border-left: 2px solid white ;
+}
+
+
+.margen_li_restaurante{
+    height: auto !important;
+}
+
+.texto-mapa-feelapp{
+    height: 368px !important;
+}
+.content-idioma > img{
+    display: none;
+}
+
+.nombre_idioma {
+    font-size: 23px;
+    color: #adadad;
+    text-transform: capitalize;
+    margin-top: 15px;
+}
+
+.icon-svg.icon-sombrero {
+     background: url("../images/iconos/icon_sombrero.svg") no-repeat scroll center center / 100% auto;
+ }
+
+.icon-svg.icon-dollar {
+    background: url("../images/iconos/dollar.png") no-repeat scroll center center / 100% auto;
+}
+
+.tabla_riu_class{
+    margin-top: 10px;
+}
+
+.tabla_riu_class > tbody > tr > th{
+    color: white;
+    background-color: #244159 !important;
+}
+
+
+.recepcion_servicios_icono_3 {
+    background: #244159;
+    margin-top: 10px;
+    height: 60px;
+    float: left;
+    width: 15%;
+    margin-left: 5%;
+    padding-left: 5px;
+    height: 87px;
+    padding-top: 17px;
+}
+
+.padding_arriba_35 > ul > li {
+ padding-top: 20px;
+}
+
+.recepcion_servicios_altamar.color_fondo_impar {
+    background: #244159;
+    height: 207px;
+    width: 90%;
+    margin-left: 5%;
+}
+
+.recepcion_servicios_altamar > .recepcion_servicios_icono > .recepcion_servicios_icono_texto {
+    color: #ffffff;
+}
+
+.recepcion_servicios_altamar > .recepcion_servicios_texto {
+    width: 100%;
+    height: 200px;
+}
+
+.volver-index{
+    width: 50px;
+    height: 52px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-color: rgba(0,0,0,0.05) !important;
+    border-left: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.volver-index > img{
+    width: 25px;
+    height: auto;
+}
+
+.volver-index-btn {
+    width: 50px;
+    height: 52px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-color: rgba(0,0,0,0.05) !important;
+    border-left: 1px solid;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#page-content-scroll,.content-superior-menu-lateral{
+    /*overflow-y: scroll;*/
+    overflow-y: scroll !important; /* has to be scroll, not auto */
+    -webkit-overflow-scrolling: touch !important;
+}
+
+.css_webapp_100{
+    width: 100%;
+}
+
+.imagen_habitaciones_pinero{
+    height: 175px !important;
+}
+
+
+/*******************************************************/
+
+.fondo-popup-zoom{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top:0; left:0;
+    background-color: #ffffff;
+    z-index: 1000
+}
+
+.content-popup{
+    width: 100%;
+    height: 93%;
+    overflow-y: scroll !important; /* has to be scroll, not auto */
+    -webkit-overflow-scrolling: touch !important;
+    /*display: flex;*/
+    /*align-items: center;*/
+    /*justify-content: center;*/
+}
+
+.img-popup{
+    width: 100%;
+    height: auto;
+}
+
+.back-popup{
+    width: 100%;
+    height: 7%;
+    background: #B59461;
+    color: #ffffff;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-popup > img{
+    height: 90%;
+    width: auto;
+}
+
+
+/*************** SPA ***************/
+
+.css_imagen_spa{
+    width: 100%;
+    height: auto;
+}
+
+.content-btn-totem{
+    width: 96%;
+    margin: 0px 2% 10px 2%;
+    height: 160px;
+    float: left;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #B59461;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.titulo-btn-totem{
+    width: 100%;
+    height: auto;
+    float: left;
+    text-transform: uppercase;
+    font-size: 20px;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 1px 1px #0b0b0b;
+}
+
+
+/**************** MAPA ******************/
+
+.div-punto-mapa{
+    /*height: 47.7px;*/
+    /*float: left;*/
+    /*margin-top: 8px;*/
+    /*width: 45%;*/
+    /*position: relative;*/
+    /*background: #AB9767;*/
+    /*font-family: Arial,Sans-seriff;*/
+    /*margin-left: 28px;*/
+
+    height: 47.7px;
+    float: left;
+    margin-top: 8px;
+    width: 300px;
+    position: relative;
+    background: #AB9767;
+    font-family: nobel;
+    margin-left: 5px;
+    font-size: 16px;
+
+}
+
+
+.punto-numero-mapa{
+    width: 30px;
+    height: 100%;
+    float: left;
+    text-align: center;
+    background: #7f0c35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.punto-nombre-mapa{
+    width: 250px;
+    height: 100%;
+    float: left;
+    display: flex;
+    align-items: center;
+    /*justify-content: center;*/
+    padding: 0px 10px 0px 10px;
+}
+
+
+/**************/
+
+.alto_recepcion{
+    height: 230px !important;
+}
+
+
+.js_contenidos_masinfo{
+    background-color: #0099b6;
+    font-weight: bold;
+    margin-top: 205px;
+}
+
+.div-punto-mapa{
+    /*height: 47.7px;*/
+    /*float: left;*/
+    /*margin-top: 8px;*/
+    /*width: 45%;*/
+    /*position: relative;*/
+    /*background: #AB9767;*/
+    /*font-family: Arial,Sans-seriff;*/
+    /*margin-left: 28px;*/
+
+    height: 47px;
+    float: left;
+    margin-top: 4px;
+    width: 96%;
+    position: relative;
+    background: #d6ba8b;
+    font-family: nobel;
+    margin-left: 2%;
+    font-size: 16px;
+    color: #000000;
+
+}
+
+
+.punto-numero-mapa{
+    width: 47px;
+    height: 100%;
+    float: left;
+    text-align: center;
+    background: #7f0c35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.punto-nombre-mapa{
+    width: 82%;
+    height: 100%;
+    float: left;
+    display: flex;
+    align-items: center;
+    /*justify-content: center;*/
+    padding: 0px 10px 0px 10px;
+    font-size: 15px;
+    line-height: normal;
+}
+
+
+.punto_blanco > .punto-numero-mapa{
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #d6ba8b;
+    height: 47px;
+}
+
+.punto_gris > .punto-numero-mapa{
+    background: #7d7f80;
+    color: #ffffff;
+}
+
+.punto_rojo > .punto-numero-mapa{
+    background: #B59461;
+    color: #ffffff;
+}
+
+.punto_medico > .punto-numero-mapa{
+    background: red;
+    font-size: 35px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.css_tabla_res_dias_semana{
+    font-size: 11px !important;
+}
+
+
+.img-ubica{
+    width: 10px;
+    display: contents;
+}
+
+
+/************ Reserva restaurantes **************/
+
+.content_btn_superior_restaurantes{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    padding: 10px 10px 10px 10px;
+}
+
+.titulo-content-cartas{
+    font-size: 24px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #B59461;
+    color: #B59461;
+    text-align: center;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    line-height: 20px;
+    left: 0;
+}
+
+.cartas_principales{
+    background: #ffffff;
+    /*color: #B59461;*/
+    color: #7A2146;
+    width: auto;
+    padding: 2px 6px 2px 6px;
+    margin: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 35%;
+    border: 3px solid #7A2146;
+    font-weight: bold;
+}
+
+.cartas_principales_dorado{
+    color: #B59461;
+    border: 3px solid #B59461;
+}
+
+.icono-cartas{
+    height: 25px;
+    width: 25px;
+    margin-right: 7px;
+}
+
+
+.btn_reserva_restaurante{
+    background: #e4002b;
+    position: absolute;
+    padding: 2px 6px 2px 6px;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 14px;
+    bottom: 12px;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icono-cartas-restaurante{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/carta.svg") no-repeat scroll center center / 80% auto;
+    width: 25px;
+    height: 25px;
+    margin-right: 6px;
+}
+
+.icono-reserva-restaurante{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/calendario.svg") no-repeat scroll center center / 80% auto;
+    width: 25px;
+    height: 25px;
+    margin-right: 6px;
+}
+
+.icono-tv{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/television.svg") no-repeat scroll center center / 80% auto;
+    width: 25px;
+    height: 25px;
+    margin-right: 6px;
+}
+
+.icono-cartas-minibar {
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/minibar12.svg") no-repeat center center / auto 100%;
+}
+
+.icono-cartas-room_service {
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/room_service1.svg") no-repeat center center / auto 100%;
+}
+
+.icono-cartas-cocktails {
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/cocktail1.svg") no-repeat center center / auto 100%;
+}
+
+.icono-cartas-tequilas {
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/tequilas.svg") no-repeat center center / auto 90%;
+}
+
+.icono-cartas-smoothies {
+    background: url("https://live.feeltourist.com/majestic/ccontenido/_general/feelapp/iconos/smoothies1.svg") no-repeat center center / auto 100%;
+}
+
+.icono-cartas-desayuno_unique {
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/desayuno_unique1.svg") no-repeat center center / auto 100%;
+}
+
+.icono-cartas-carta{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/carta_r1.svg") no-repeat center center / auto 100%;
+}
+
+.icono-cartas-vino{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/wine1.svg") no-repeat center center / auto 100%;
+}
+
+.icono-cenas-romanticas{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/romantic-dinner.svg") no-repeat center center / auto 100%;
+}
+
+.icono-room-service{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/room_service.svg") no-repeat center center / auto 80%;
+}
+
+.icono-vinos{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/wine.svg") no-repeat center center / auto 80%;
+}
+
+.icono-cigarros{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/puro.svg") no-repeat center center / auto 80%;
+}
+
+/* Iconos para menus de navidad y noche vieja. */
+.icono-menu-navidad{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/christmas.svg") no-repeat center center / auto 100%;
+}
+
+.icono-menu-nochevieja{
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/new-year.svg") no-repeat center center / auto 100%;
+}
+
+.texto_contenido_popup{
+    padding: 5px 10px 5px 10px;
+    font-size: 16px;
+    color: #B59461;
+    text-align: center;
+}
+
+.imagen_tabla{
+    width: 90%;
+    margin-left: 5%;
+}
+
+
+/************* Centro Gastronómicos ************/
+.content_centro_gastronomico{
+    position: relative;
+    width: auto;
+    height: auto;
+    margin-bottom: 20px;
+    background: #e1e1e1;
+}
+
+.content_cg_imagen{
+    background-size: cover;
+    background-position: center center;
+    width: 100%;
+    height: 175px;
+    position: relative;
+}
+
+.content_gc_datos{
+    padding: 20px;
+}
+
+.titulo_gc{
+    width: 100%;
+    padding: 5px 10px 5px 10px;
+    color: #ffffff;
+    background: #B59461;
+}
+
+.content_horarios_gastronomia{
+    padding: 0px 20px 20px 20px;
+}
+
+.content_horario_gastronomia{
+    border-bottom: 1px solid #B59461;
+    margin-bottom: 10px;
+}
+
+.content_horario_gastronomia:last-child{
+    border-bottom: 0px;
+}
+
+.content_horario_gastronomia > div{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+.icono_horario_gastronomia{
+    /*background: url("https://live.feeltourist.com/majestic/contenido/_general/iconos/iconos_svg/horarior.svg") no-repeat scroll center center / 100% auto;*/
+    background: url("https://live.feeltourist.com/majestic/contenido/_general/iconos/iconos_svg/reloj_tiempo.svg") no-repeat scroll center center / 85% auto;
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+}
+
+.dias_apertura_gastronomia{
+    font-size: 12px;
+}
+
+.icon-svg.tamano_icono.icon-tamano_hab {
+    width: 0px;
+}
+
+
+.content_cartas_general{
+    position: relative;
+    bottom: 10px;
+    right: 0;
+    /*background: #ffffff;*/
+    width: 90%;
+    margin-left: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #B59461;
+    /*border: 2px solid #B59461;*/
+    text-transform: uppercase;
+    flex-flow: row wrap;
+}
+
+.content_cartas_general:empty{
+    display: none !important;
+}
+
+.content_carta_franja,.content_carta_franja-v1{
+    background: #ffffff;
+    margin-top: 5px;
+    margin-left: 5px;
+    padding: 0px 5px 0px 5px;
+    border: 2px solid #B59461;
+    /*border-left: 0px;*/
+    display: flex;
+    flex: 1 1 46%;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    max-width: 50%;
+    background-position: left 3px center !important;
+    background-repeat: no-repeat !important;
+    background-size: 20px !important;
+    padding-left: 25px !important;
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/carta_r.svg") !important;
+}
+
+/*.content_carta_franja:first-child{*/
+/*    border-left: 2px solid #B59461 !important;*/
+/*}*/
+
+/*.restaurante_ficha_carta_botton.js_contenidos_masinfo_idioma{*/
+/*    !*border: 3px solid #6d6058;*!*/
+/*    border: 3px solid #B59461;*/
+/*    box-shadow: 2px 3px 10px 0px;*/
+/*    font-weight: bold;*/
+/*    background: #ffffff !important;*/
+/*    color: #B59461 !important;*/
+/*    background-position: left 3px center !important;*/
+/*    background-repeat: no-repeat !important;*/
+/*    background-size: 20px !important;*/
+/*    padding-left: 40px !important;*/
+/*    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/feelapp/iconos/carta_r.svg") !important;*/
+/*    !*padding: 8px 10px 8px 38px !important;*!*/
+/*    font-size: 12px;*/
+/*}*/
+
+.css_the_club_titulo{
+    background: #8b8d88 !important;
+}
+
+.css_strong{
+    font-weight: bolder;
+}
+
+/* Cartas con botones de idiomas */
+
+.content_cartas_detalle {
+    width: 100%;
+    background: #B59461;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content_cartas_detalle > .content_carta_izquierda {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    width: 100%;
+    border-left: 1px solid;
+    font-size: 3vw;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 5px 2px 5px 2px;
+}
+
+.content_carta_izquierda:first-child {
+    border-left: 0px !important;
+}
+
+.content_carta_izquierda.active{
+    background: #393939 !important;
+}
+
+.img-popup-carta{
+    display: none;
+    /*transition: all 0.5s ease-out;*/
+}
+
+.img-popup-carta.active{
+    display: block;
+}
+
+.displayBlock{
+    display: block !important;
+}
+
+.icon-go-majestic{
+    height: 42px;
+    width: auto;
+    position: absolute;
+    top: 8px;
+    left: 15px;
+}
+
+
+/* Cartas */
+
+.content-cartas-descripcion{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    padding: 10px 10px 10px 10px;
+    background-color: #d4d4d5;
+}
+
+.content-cartas-descripcion > div{
+    margin: 5px !important;
+    flex: 1 1 35%;
+    background-color: var(--color-principal);
+    color: #ffffff;
+    border-radius: 5px;
+    max-width: 50%;
+    position: initial !important;
+    background-image: none !important;
+    padding: 2px 5px 2px 5px !important;
+    text-align: center !important;
+}
+
+.content-cartas-descripcion .icono-cartas {
+    display: none;
+}
+
+.texto_cartas{
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+@media only screen and (max-width:361px){
+    .cartas_principales_dorado > .texto_cartas {
+        font-size:13px;
+    }
+}
+.css_texto_dress {
+    color: #AB9767;
+    /* font-weight: bold; */
+}
+
+/* Cartas de navidad y fin de año en gastronomia */
+.content_horario_gastronomia_navidad{
+    /* border-bottom: 1px solid #B59461; */
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+}
+
+
+.content_horario_gastronomia_navidad > div{
+    position: relative;
+    bottom:0;
+    width: 45%;
+    border: 0px solid black !important;
+    margin: auto!important;
+    text-align: center;
+}
+
+.content_horario_gastronomia_navidad{
+    border-bottom: 0px;
+    right: 0!important;
+}
+
+.restaurante_ficha_carta_botton_franjas {
+    bottom: -5px !important;
+}
+
+@media only screen and (max-width:390px){
+    .content_horario_gastronomia_navidad > div {
+        font-size:10px!important;
+    }
+
+    .content_horario_gastronomia_navidad .restaurante_ficha_carta_botton.js_contenidos_masinfo_idioma, .content_horario_gastronomia_navidad .restaurante_ficha_carta_botton.js_contenidos_masinfo_jpg_idiomas {
+        background-size: 17px !important;
+    }
+}
+/* Fin cartas de navidad y fin de año en gastronomia */

@@ -1,0 +1,348 @@
+.fondo_encuesta{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 1080px;
+    height: 1920px;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-encuesta{
+    background: #ffffff;
+    width: 95%;
+    margin-left: 2.5%;
+    height: calc(100% - 95px);
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.titulo_encuesta{
+    color: #B59461;
+    font-size: 22px;
+    font-weight: 600;
+    width: 100%;
+    padding-bottom: 5px;
+    font-family: 'Roboto', sans-serif;
+    float: left;
+    margin-bottom: 5px;
+    margin-top: 50px;
+    text-transform: uppercase;
+}
+
+.content-pregunta-encuesta{
+    border-top: 1px solid #B59461;
+    position: relative;
+    float: right;
+    width: 100%;
+    height: auto;
+}
+
+.texto_pregunta{
+    float: left;
+    width: 500px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    /*justify-content: center;*/
+}
+
+
+.content-texto-valoracion{
+    position: relative;
+    float: right;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.texto-valoracion{
+    float: right;
+    font-size: 10px;
+    width: 55px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.content-circulos-opinion{
+    position: relative;
+    height: auto;
+    float: right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.circulo-opinion{
+    float: right;
+    font-size: 10px;
+    width: 55px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circulo-encuesta{
+    width: 35px;
+    height: 35px;
+    border: 1px solid #B59461;
+    border-radius: 25px;
+}
+
+
+.circulo-opinion.selected > .circulo-encuesta{
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: none;
+    width: 40px;
+    height: 40px;
+}
+
+.opinion_1.selected > .circulo-encuesta{
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/iconos/iconos_encuestas/muy_bien.png");
+}
+
+.opinion_2.selected > .circulo-encuesta{
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/iconos/iconos_encuestas/bien.png");
+}
+
+.opinion_3.selected > .circulo-encuesta{
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/iconos/iconos_encuestas/regular.png");
+}
+
+.opinion_4.selected > .circulo-encuesta{
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/iconos/iconos_encuestas/mal.png");
+}
+
+.opinion_5.selected > .circulo-encuesta{
+    background-image: url("https://live.feeltourist.com/majestic/contenido/_general/iconos/iconos_encuestas/muy_mal.png");
+}
+
+.content-footer-encuesta{
+    width: 100%;
+    float: left;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content-numero-pagina{
+    width: 20%;
+    float: left;
+    text-align: center;
+}
+
+.content-boton-pagina{
+    width: 40%;
+    float: left;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-cambio-pagina{
+    text-transform: uppercase;
+    font-size: 18px;
+    text-align: center;
+    padding: 10px;
+    background: #B59461;
+    color: #ffffff;
+    width: 180px;
+    box-shadow: 1px 1px black;
+}
+
+.pagina_encuesta{
+    width: 100%;
+    position: relative;
+}
+
+.ocultar_pagina{
+    display: none;
+}
+
+.content-tipo-comentarios{
+    width: 100%;
+    position: relative;
+    height: auto;
+}
+
+.tipo-comentario-encuesta{
+    width: 49%;
+    height: 125px;
+    border: 1px solid gray;
+    /*background: red;*/
+    float: left;
+    margin-right: 2px;
+    text-align: center;
+}
+
+.tipo-comentario-encuesta>img{
+    height: 60px;
+    width: auto;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    display: inline;
+}
+
+.tipo-comentario-encuesta>p{
+    width: 100%;
+    font-size: 22px;
+}
+
+.tipo-comentario-encuesta.selected{
+    border: 2px solid #B59461;
+    background: rgba(103, 186, 175, 0.3);
+}
+
+.titulo_comentario_encuesta{
+    /*width: 753px;*/
+    width: 100%;
+    background: #B59461;
+    padding: 5px;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: initial;
+    margin-bottom: 30px;
+}
+
+#comentario_encuesta{
+    border: 2px solid #B59461;
+    font-size: 22px;
+    margin-top: 15px;
+    width: 100%;
+    float: left;
+}
+
+
+/*.ui-keyboard{*/
+/*width: 990px !important;*/
+/*border-radius: 20px !important;*/
+/*position: absolute !important;*/
+/*left: 45px !important;*/
+/*top: 1410px !important;*/
+/*display: block !important;*/
+/*}*/
+
+.ui-keyboard-button{
+    width: 60px;
+}
+
+#encuesta_numero_habitacion{
+    width: 50%;
+    height: 50px;
+    margin-left: 25%;
+    margin-top: 100px;
+    font-size: 20px;
+    border: 1px solid  #B59461;
+    border-radius: 5px;
+}
+
+.titulo_habitacion_encuesta{
+    text-align: center;
+    font-size: 35px;
+    /*margin-top: 300px;*/
+}
+
+.textarea_encuesta{
+    font-weight: bold;
+}
+
+.titulo-formulario-encuesta{
+    width: 100%;
+    font-size: 26px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    float: left;
+}
+
+
+.input-encuesta{
+    width: 100%;
+    height: 50px;
+    margin-left: 0%;
+    margin-top: 0px;
+    font-size: 20px;
+    float: left;
+    border: 1px solid #B59461;
+    border-radius: 5px;
+}
+
+.margin-top-encuesta{
+    margin-top: 20px;
+}
+
+.input-10{
+    float: left;
+    width: 10%;
+}
+
+
+.input-40{
+    float: left;
+    width: 40%;
+}
+
+.div-texto-telefono{
+    height: 50px;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    width: auto;
+    float: left;
+}
+
+.content-tipo3{
+    width: 100%;
+    float: left;
+}
+
+.content-palabra-tipo3{
+    width: auto;
+    padding: 10px;
+    font-size: 18px;
+    text-transform: uppercase;
+    border: 1px solid #B59461;
+    color: #000000;
+    float: left;
+    margin-right: 10px;
+}
+
+.content-palabra-tipo3.selected{
+    color: #ffffff;
+    background: #B59461;
+}
+
+.encuesta_gracias{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 40%;
+    color: #B59461;
+}
+
+.ui-keyboard-tab,.ui-keyboard-enter{
+    width: 100px;
+}
+
+.ui-keyboard-space{
+    width: 300px;
+}
